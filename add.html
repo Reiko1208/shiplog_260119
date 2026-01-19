@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShipLog｜船宿情報登録</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1 class="app-title">ShipLog</h1>
+      <a href="index.php" class="header-link">一覧へ戻る</a>
+    </header>
+
+    <main>
+      <section class="form-section">
+        <h2>船宿情報を登録</h2>
+
+        <form id="ship-form">
+          <fieldset class="form-block">
+            <legend>基本情報</legend>
+
+            <div class="form-row two-col">
+              <div>
+                <label for="name">船宿名</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+
+              <div>
+                <label for="area">エリア</label>
+                <select id="area" name="area" required>
+                  <option value="" disabled selected>選択してください</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div>
+                <label for="access">アクセス</label>
+                <input type="text" id="access" name="access">
+              </div>
+
+              <div>
+                <label for="target">魚種</label>
+                <input type="text" id="target" name="target" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="season">シーズン</label>
+              <input type="text" id="season" name="season">
+            </div>
+
+            <div class="form-row">
+              <label for="url">URL</label>
+              <input type="url" id="url" name="url">
+            </div>
+          </fieldset>
+
+          <fieldset class="form-block">
+            <legend>メモ</legend>
+            <div class="form-row">
+              <textarea id="memo" name="memo" rows="3"></textarea>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit">保存</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
